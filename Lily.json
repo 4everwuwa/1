@@ -1,0 +1,165 @@
+{
+  "id": "lily-mobile",
+  "spec": 3,
+  "version": "1.1.0",
+  "type": "color",
+  "display": {
+    "name": "Lily",
+    "description": "A dark blue and lavender theme with the Lily artwork visible through app panels.",
+    "authors": [
+      {
+        "name": ".wait4you"
+      }
+    ]
+  },
+  "main": {
+    "type": "dark",
+    "background": {
+      "url": "https://cdn.phototourl.com/member/2026-12-17-d68a71b5-0e1e-486c-8b58-7f1a52cc3c14.jpg",
+      "opacity": 0.75
+    },
+    "semantic": {
+      "BACKGROUND_PRIMARY": {
+        "type": "raw",
+        "value": "#171a2c",
+        "opacity": 0.62
+      },
+      "BACKGROUND_SECONDARY": {
+        "type": "raw",
+        "value": "#121525",
+        "opacity": 0.68
+      },
+      "BACKGROUND_SECONDARY_ALT": {
+        "type": "raw",
+        "value": "#101322",
+        "opacity": 0.72
+      },
+      "BACKGROUND_TERTIARY": {
+        "type": "raw",
+        "value": "#0d1020",
+        "opacity": 0.72
+      },
+      "BACKGROUND_MOBILE_PRIMARY": {
+        "type": "raw",
+        "value": "#171a2c",
+        "opacity": 0.62
+      },
+      "BACKGROUND_MOBILE_SECONDARY": {
+        "type": "raw",
+        "value": "#121525",
+        "opacity": 0.68
+      },
+      "BACKGROUND_NESTED_FLOATING": {
+        "type": "raw",
+        "value": "#121525",
+        "opacity": 0.78
+      },
+      "BG_BASE_PRIMARY": {
+        "type": "raw",
+        "value": "#171a2c",
+        "opacity": 0.62
+      },
+      "BG_BASE_SECONDARY": {
+        "type": "raw",
+        "value": "#121525",
+        "opacity": 0.68
+      },
+      "BG_BASE_TERTIARY": {
+        "type": "raw",
+        "value": "#0d1020",
+        "opacity": 0.72
+      },
+      "BACKGROUND_MODIFIER_HOVER": {
+        "type": "raw",
+        "value": "#a99be8",
+        "opacity": 0.1
+      },
+      "BACKGROUND_MODIFIER_ACTIVE": {
+        "type": "raw",
+        "value": "#a99be8",
+        "opacity": 0.18
+      },
+      "BACKGROUND_MODIFIER_SELECTED": {
+        "type": "raw",
+        "value": "#a99be8",
+        "opacity": 0.14
+      },
+      "BACKGROUND_ACCENT": {
+        "type": "raw",
+        "value": "#8995df",
+        "opacity": 1
+      },
+      "BACKGROUND_MENTIONED": {
+        "type": "raw",
+        "value": "#a99be8",
+        "opacity": 0.12
+      },
+      "BACKGROUND_MENTIONED_HOVER": {
+        "type": "raw",
+        "value": "#a99be8",
+        "opacity": 0.18
+      },
+      "HEADER_PRIMARY": "#f1efff",
+      "HEADER_SECONDARY": "#c2bfdc",
+      "TEXT_NORMAL": "#e1def5",
+      "TEXT_PRIMARY": "#f1efff",
+      "TEXT_MUTED": "#a09dbb",
+      "TEXT_LINK": "#b5aaf5",
+      "INTERACTIVE_NORMAL": "#aaa7c6",
+      "INTERACTIVE_HOVER": "#e4e0ff",
+      "INTERACTIVE_ACTIVE": "#f1efff",
+      "INTERACTIVE_MUTED": "#77738f",
+      "CHANNELS_DEFAULT": "#aaa7c6",
+      "CHANNEL_ICON": "#8f8ba9",
+      "INPUT_BACKGROUND": {
+        "type": "raw",
+        "value": "#0d1020",
+        "opacity": 0.82
+      },
+      "REDESIGN_CHAT_INPUT_BACKGROUND": {
+        "type": "raw",
+        "value": "#121525",
+        "opacity": 0.82
+      },
+      "CHAT_BACKGROUND": {
+        "type": "raw",
+        "value": "#171a2c",
+        "opacity": 0.62
+      },
+      "EMBED_BACKGROUND": {
+        "type": "raw",
+        "value": "#121525",
+        "opacity": 0.78
+      },
+      "CARD_PRIMARY_BG": {
+        "type": "raw",
+        "value": "#171a2c",
+        "opacity": 0.76
+      },
+      "REDESIGN_BUTTON_TERTIARY_BACKGROUND": {
+        "type": "raw",
+        "value": "#121525",
+        "opacity": 0.78
+      },
+      "SPOILER_HIDDEN_BACKGROUND": "#77719f",
+      "SPOILER_REVEALED_BACKGROUND": {
+        "type": "raw",
+        "value": "#77719f",
+        "opacity": 0.25
+      }
+    },
+    "raw": {
+      "BRAND_500": "#8995df",
+      "BRAND_560": "#7682cf",
+      "BRAND_600": "#6874bd",
+      "PRIMARY_100": "#f1efff",
+      "PRIMARY_200": "#e1def5",
+      "PRIMARY_300": "#c2bfdc",
+      "PRIMARY_400": "#aaa7c6",
+      "PRIMARY_500": "#8f8ba9",
+      "PRIMARY_600": "#625f7d",
+      "PRIMARY_700": "#25283d",
+      "PRIMARY_800": "#171a2c"
+    }
+  }
+}
