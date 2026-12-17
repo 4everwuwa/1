@@ -1,0 +1,136 @@
+/**
+ * @name Lily Mobile Theme
+ * @author .wait4you
+ * @version 1.0
+ * @description Lily-themed mobile Discord layout with a cool blue and lavender palette
+ */
+
+@import url(https://puckzxz.github.io/NotAnotherAnimeTheme/build/v3/naat.v3.css);
+
+:root {
+	--theme-background-image: url(https://cdn.phototourl.com/member/2026-12-17-d68a71b5-0e1e-486c-8b58-7f1a52cc3c14.jpg);
+	--main-theme-color: rgb(235, 72, 232);
+	--theme-transparency: rgba(22, 29, 58, 0.78);
+	--home-icon-image: var(--theme-background-image);
+	--home-icon-image-position: center 38%;
+	--home-icon-image-zoom: 100%;
+	--server-listing-width: 126px;
+	--font-size: 100%;
+
+	--mention-color: rgba(154, 169, 255, 0.12);
+	--mention-sider: rgb(155, 174, 255);
+	--mention-hover-color: rgba(154, 169, 255, 0.18);
+	--category-hover-color: rgb(155, 174, 255);
+	--unread-server-animation: rainbow;
+
+	--video-screen-button-background-color: rgba(180, 194, 255, 0.18);
+	--video-screen-button-foreground-color: white;
+	--video-screen-button-background-hovor-color: rgba(180, 194, 255, 0.28);
+	--video-screen-button-foreground-hovor-color: white;
+
+	--member-listing-role-color: var(--main-theme-color);
+	--small-user-popout-background-image: var(--theme-background-image);
+	--small-user-popout-background-transparency: rgba(18, 23, 48, 0.76);
+	--small-user-popout-background-image-position: center 35%;
+	--big-user-popout-background-image: var(--theme-background-image);
+	--big-user-popout-background-transparency: rgba(18, 23, 48, 0.72);
+	--big-user-popout-background-image-position: center 35%;
+
+	--code-markup-background-color: rgba(18, 23, 48, 0.82);
+	--code-markup-border: 1px solid rgba(188, 198, 255, 0.14);
+	--message-box-transparency: rgba(18, 23, 48, 0.78);
+	--embed-background-transparency: rgba(18, 23, 48, 0.76);
+	--message-hover-buttons-background: rgba(180, 194, 255, 0.12);
+	--context-menu-transparency: rgba(18, 23, 48, 0.92);
+
+	--add-discover-icon-transparency: rgba(180, 194, 255, 0.16);
+	--add-discover-icon-color: rgb(151, 169, 240);
+	--channel-limit-count-color: var(--channels-default);
+	--channel-limit-background-left: rgba(180, 194, 255, 0.08);
+	--channel-limit-background-right: rgba(180, 194, 255, 0.16);
+	--scrollbar-color: rgba(180, 194, 255, 0.22);
+
+	--unread-message-divider-color: rgb(151, 169, 240);
+	--unread-message-divider-font-color: #fff;
+	--new-messages-bar-background-color: rgb(121, 138, 224);
+	--new-messages-bar-font-color: #fff;
+
+	--emoji-menu-background-color: rgba(18, 23, 48, 0.94);
+	--emoji-menu-sider-background-color: rgba(18, 23, 48, 0.55);
+	--emoji-menu-server-header-background-color: rgba(18, 23, 48, 0.88);
+	--emoji-menu-bottom-bar-background-color: rgba(18, 23, 48, 0.96);
+	--emoji-menu-search-bar-background-color: rgba(180, 194, 255, 0.12);
+	--message-search-menu-background-color: rgba(18, 23, 48, 0.94);
+	--message-search-container-background-color: rgba(18, 23, 48, 0.82);
+	--message-search-result-background-color: rgba(180, 194, 255, 0.07);
+
+	--text-voice-channel-color: rgb(161, 168, 196);
+	--text-voice-channel-hover-color: rgb(232, 235, 255);
+	--text-voice-channel-selected-text-color: #fff;
+	--unread-text-channel-color: #fff;
+	--unread-text-channel-bubble-color: var(--main-theme-color);
+	--folder-background-color: rgba(31, 38, 72, 0.92);
+	--expanded-folder-background-color: transparent;
+
+	--reaction-emoji-background-color: rgba(18, 23, 48, 0);
+	--reaction-emoji-border-color: 1px solid transparent;
+	--reaction-emoji-hover-background-color: rgba(180, 194, 255, 0.12);
+	--reaction-emoji-hover-border-color: rgba(180, 194, 255, 0.22);
+}
+
+/* Compact mobile-friendly layout */
+@media (max-width: 767px) {
+	:root {
+		--font-size: 92%;
+		--server-listing-width: 72px;
+	}
+
+	.appMount_fae9dd,
+	.app_a01d91,
+	.bg__960e4 {
+		background-image:
+			linear-gradient(rgba(12, 18, 42, 0.48), rgba(12, 18, 42, 0.72)),
+			var(--theme-background-image);
+		background-size: cover;
+		background-position: 54% center;
+		background-repeat: no-repeat;
+	}
+
+	[class*="sidebar"] {
+		border-radius: 0 14px 14px 0;
+		overflow: hidden;
+	}
+
+	[class*="chatContent"] {
+		padding-inline: 8px;
+	}
+
+	[class*="message"] [class*="avatar"] {
+		width: 36px;
+		height: 36px;
+	}
+
+	[class*="channelTextArea"] {
+		margin-inline: 6px;
+		border: 1px solid rgba(180, 194, 255, 0.12);
+		border-radius: 18px;
+	}
+
+	[class*="container"][class*="member"] {
+		min-width: 0;
+	}
+
+	[class*="searchBar"] {
+		border-radius: 16px;
+	}
+
+	[class*="modal"] {
+		border: 1px solid rgba(180, 194, 255, 0.16);
+		border-radius: 18px;
+	}
+
+	[class*="backdrop"] {
+		background: rgba(8, 12, 32, 0.72) !important;
+		backdrop-filter: blur(8px);
+	}
+}
